@@ -13,5 +13,11 @@ public class Main {
 //        Wydrukuj informację jakich skrótów użyjesz do sformatowania kodu oraz utworzenia obiektu.
 
 //        Po zakończeniu działań w klasie Main i Info dołącz brancha 'excercises' do 'master' i zaktualizuj GitHuba
+        System.out.println(" Po zakończeniu szkoły średniej chcialbym pracować jako programista.");
+        System.out.println(" Można to zrobić za pomocą terminala lub wiersza poleceń.");
+        System.out.println("ctrl + alt + L , alt + insert");
+
+
     }
+
 }
