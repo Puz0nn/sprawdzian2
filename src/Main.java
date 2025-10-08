@@ -16,7 +16,7 @@ public class Main {
         System.out.println(" Po zakończeniu szkoły średniej chcialbym pracować jako programista.");
         System.out.println(" Można to zrobić za pomocą terminala lub wiersza poleceń.");
         System.out.println("ctrl + alt + L , alt + insert");
-
+        System.out.println("skonczone");
 
     }
 
